@@ -1,0 +1,37 @@
+.herro-section{
+    padding: 90px 0;
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size: auto 100%;
+    
+    &.contact-herro{
+        padding: 15.3rem 0 15.4rem;
+    }
+    .herro-content{
+        background-color: rgba(#fff, 0.6);
+        .herro-categories{
+            a{
+                line-height: 2rem;
+                font-size: 1.4rem;
+            }
+        }
+        .separatrot{
+            line-height: 2rem;
+            font-size: 1.4rem;
+        }
+        .herro-date{
+            line-height: 2rem;
+            font-size: 1.4rem;
+        }
+        .herro-description{
+            margin-bottom: 5.9rem;
+        }
+        .herro-info-data{
+            padding-top: 1.3rem;
+            a, p{
+                color:#586C88;
+                text-decoration: none;
+            }
+        }
+    }
+}
